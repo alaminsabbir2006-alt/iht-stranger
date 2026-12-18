@@ -1,66 +1,39 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#101827">
-<title>IHT Stranger — One Network. All IHTs.</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101827"><title>IHT Stranger — Student Chat</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="topbar">
-  <a class="brand" href="#"><span class="brand-mark">IS</span><span>IHT <b>STRANGER</b><small>ONE NETWORK. ALL IHTs.</small></span></a>
-  <nav><a href="#directory">Institutes</a><a href="#community">Community</a><a href="#notices">Notices</a></nav>
-  <a class="outline-btn" href="#about">About</a>
-</header>
-<main>
-<section class="hero">
-  <div class="hero-copy">
-    <span class="eyebrow"><i></i> BANGLADESH IHT STUDENT NETWORK</span>
-    <h1>One Network.<br><em>All IHTs.</em></h1>
-    <p>A shared space for Health Technology students to connect, learn, exchange ideas and grow together.</p>
-    <div class="hero-actions"><a class="primary-btn" href="#directory">Explore institutes <span>↗</span></a><a class="text-btn" href="#community">Explore community →</a></div>
-    <div class="hero-note"><span class="avatars">✦ ◉ ✧</span> Built for the IHT student community</div>
-  </div>
-  <div class="hero-art" aria-label="Abstract network illustration">
-    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-    <div class="orb-main">IHT<span>+</span></div>
-    <div class="node node-a">LAB</div><div class="node node-b">PH</div><div class="node node-c">RAD</div><div class="node node-d">DENT</div>
-    <div class="art-caption">CONNECT · SHARE · GROW</div>
-  </div>
-</section>
-<section class="stats">
-  <div><strong>01</strong><span>One connected community</span></div>
-  <div><strong>02</strong><span>Government & private IHTs</span></div>
-  <div><strong>03</strong><span>Learn beyond the classroom</span></div>
-</section>
-<section class="section" id="directory">
-  <div class="section-head"><div><span class="eyebrow">FIND YOUR INSTITUTE</span><h2>Explore the IHT network</h2><p>Discover institutes and connect with the wider student community.</p></div><span class="section-count">DIRECTORY / 01</span></div>
-  <div class="directory-tools"><input id="search" type="search" placeholder="Search by institute or city..." aria-label="Search institutes"><select id="type"><option value="all">All institutes</option><option value="Government">Government</option><option value="Private">Private</option></select></div>
-  <div class="institute-grid" id="instituteGrid">
-    <article class="institute-card"><div class="card-top"><span class="tag gov">GOVERNMENT</span><span>01</span></div><h3>Institute of Health Technology, Dhaka</h3><p>Dhaka, Bangladesh</p><div class="card-foot">Institute listing <span>↗</span></div></article>
-    <article class="institute-card"><div class="card-top"><span class="tag gov">GOVERNMENT</span><span>02</span></div><h3>Institute of Health Technology, Rajshahi</h3><p>Rajshahi, Bangladesh</p><div class="card-foot">Institute listing <span>↗</span></div></article>
-    <article class="institute-card"><div class="card-top"><span class="tag gov">GOVERNMENT</span><span>03</span></div><h3>Institute of Health Technology, Gopalganj</h3><p>Gopalganj, Bangladesh</p><div class="card-foot">Institute listing <span>↗</span></div></article>
-    <article class="institute-card"><div class="card-top"><span class="tag private">PRIVATE</span><span>04</span></div><h3>Recognized private IHTs</h3><p>Bangladesh · verified listings to be added</p><div class="card-foot">Verification pending <span>↗</span></div></article>
-  </div>
-  <p class="disclaimer">Directory preview: institute entries must be checked against current official recognition records before being treated as verified.</p>
-</section>
-<section class="community" id="community">
-  <div><span class="eyebrow">A SPACE TO SHARE</span><h2>Knowledge grows<br>when we connect.</h2><p>Academic discussions, lab learning, notices and career guidance — gathered in one student-focused space.</p></div>
-  <div class="feature-list">
-    <div><span>01</span><div><b>Academic discussions</b><small>Exchange ideas across departments.</small></div><i>↗</i></div>
-    <div><span>02</span><div><b>Notices & updates</b><small>Keep track of important announcements.</small></div><i>↗</i></div>
-    <div><span>03</span><div><b>Career & internship</b><small>Explore learning and career opportunities.</small></div><i>↗</i></div>
-  </div>
-</section>
-<section class="section notices" id="notices">
-  <div class="section-head"><div><span class="eyebrow">LATEST UPDATES</span><h2>Notice board</h2><p>A dedicated place for community announcements.</p></div><span class="section-count">UPDATES / 02</span></div>
-  <div class="notice-empty"><span>✳</span><div><b>Community notices will appear here.</b><p>Official notices should be shared with their source and publication date.</p></div></div>
-</section>
-<section class="join" id="about"><span class="eyebrow">THE NEXT CHAPTER STARTS HERE</span><h2>Connected by learning.<br><em>Stronger together.</em></h2><p>IHT Stranger is being developed as a student community platform for recognized government and private IHTs across Bangladesh.</p><a class="primary-btn" href="mailto:hello@ihtstranger.example">Contact the team <span>↗</span></a></section>
-</main>
-<footer><a class="brand" href="#"><span class="brand-mark">IS</span><span>IHT <b>STRANGER</b><small>ONE NETWORK. ALL IHTs.</small></span></a><span>© 2026 IHT Stranger · Early website build</span></footer>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="logo">IS</div><div><b>IHT Stranger</b><small>One Network. All IHTs.</small></div></div>
+    <div class="section-label">CHAT ROOMS</div>
+    <button class="room active" data-room="global"><span>🌐</span><span><b>All IHT Students</b><small>Common room</small></span></button>
+    <div class="section-label">INSTITUTE ROOMS</div>
+    <div id="instituteRooms">
+      <button class="room" data-room="kashiani"><span>🏥</span><span><b>IHT Kashiani</b><small>Institute room</small></span></button>
+      <button class="room" data-room="dhaka"><span>🏥</span><span><b>IHT Dhaka</b><small>Institute room</small></span></button>
+      <button class="room" data-room="rajshahi"><span>🏥</span><span><b>IHT Rajshahi</b><small>Institute room</small></span></button>
+    </div>
+    <div class="sidebar-note">Be kind. Respect every student.</div>
+    <div class="profile-mini"><div class="avatar">G</div><div><b>Guest Preview</b><small>Not signed in</small></div></div>
+  </aside>
+  <main class="chat">
+    <header class="topbar"><div><div class="eyebrow">IHT STUDENT COMMUNITY</div><h1 id="roomTitle">All IHT Students</h1><p id="roomSubtitle">A shared space for students across Bangladesh</p></div><div class="online"><i></i> Community chat</div></header>
+    <div class="notice"><span>✦</span> Welcome to IHT Stranger. Keep conversations respectful and helpful.</div>
+    <section class="messages" id="messages">
+      <div class="day">WELCOME</div>
+      <div class="empty"><div class="empty-icon">✉</div><h2>Your community starts here.</h2><p>Connect with IHT students, exchange ideas and help each other grow.</p></div>
+    </section>
+    <form class="composer" id="composer">
+      <input id="messageInput" maxlength="1000" placeholder="Messaging will be enabled after secure setup…" disabled>
+      <button type="button" disabled title="Connect the database first">➤</button>
+    </form>
+    <div class="footnote">Preview mode · Live messaging is not connected yet</div>
+  </main>
+  <aside class="right-panel"><div class="panel-card"><div class="panel-icon">✦</div><h3>A network built for IHT students</h3><p>One common room plus institute-wise rooms, all in one place.</p></div><div class="panel-card rules"><h3>Community guidelines</h3><p>01 &nbsp; Be respectful</p><p>02 &nbsp; Protect personal information</p><p>03 &nbsp; No spam or harassment</p><p>04 &nbsp; Report harmful content</p></div><div class="panel-bottom">IHT Stranger <span>© 2026</span></div></aside>
+</div>
 <script src="script.js"></script>
 </body></html>
